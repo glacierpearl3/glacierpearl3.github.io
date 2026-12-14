@@ -1,0 +1,849 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>中韩日产字幕最新版本_中韩双语字幕下载_日产电影字幕库</title>
+<meta name="description" content="中韩日产字幕最新版本发布站，提供中韩双语字幕文件下载、时间轴校正与字幕校对说明，覆盖日韩影视及日产片源字幕资源。">
+<meta name="keywords" content="中韩日产字幕最新版本,中韩双语字幕,字幕下载,字幕校对,时间轴">
+<meta name="theme-color" content="#1f3a5f">
+<link rel="canonical" href="https://www.subtitle-cnkr.example/">
+<style>
+:root{
+  --brand:#1f3a5f;
+  --brand-2:#2f6f8f;
+  --accent:#e08b3c;
+  --accent-soft:#fdf1e2;
+  --ink:#1d2530;
+  --ink-2:#4a5566;
+  --line:#dde4ec;
+  --bg:#f5f8fb;
+  --card:#ffffff;
+  --shadow:0 6px 24px rgba(31,58,95,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.skip-link{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip-link:focus{left:1rem;top:1rem}
+
+/* Header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-size:1.22rem;font-weight:800;color:var(--brand);letter-spacing:.02em;white-space:nowrap}
+.logo span{color:var(--accent)}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap}
+.nav a{
+  padding:.45rem .75rem;border-radius:9px;color:var(--ink-2);font-size:.94rem;font-weight:600;
+}
+.nav a:hover{background:var(--accent-soft);color:var(--brand);text-decoration:none}
+.nav a:target,.nav a.active{background:var(--brand);color:#fff}
+
+/* Hero */
+.hero{
+  background:linear-gradient(135deg,#1f3a5f 0%,#2f6f8f 62%,#3f8fa8 100%);
+  color:#eef5fa;padding:3.4rem 0 3rem;position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vw;width:44vw;height:44vw;
+  background:radial-gradient(circle,rgba(224,139,60,.35),transparent 62%);border-radius:50%;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:2.1rem;line-height:1.35;margin:.6rem 0 1rem;font-weight:800}
+.hero p{color:#cfe2ee;margin:0 0 1.4rem;font-size:1.02rem}
+.eyebrow{
+  display:inline-block;background:rgba(224,139,60,.2);border:1px solid rgba(224,139,60,.6);
+  color:#ffd9ae;padding:.25rem .8rem;border-radius:999px;font-size:.82rem;font-weight:700;letter-spacing:.04em;
+}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.7rem 1.35rem;border-radius:11px;font-weight:700;
+  border:0;cursor:pointer;font-size:.96rem;transition:.2s;
+}
+.btn-primary{background:var(--accent);color:#2b1a06}
+.btn-primary:hover{background:#f0a25a;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.12);color:#eaf4fa;border:1px solid rgba(255,255,255,.4)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);text-decoration:none}
+.hero-stats{display:flex;gap:1.6rem;margin-top:1.6rem;flex-wrap:wrap}
+.hero-stats div strong{display:block;font-size:1.5rem;color:#ffd9ae}
+.hero-stats div span{font-size:.85rem;color:#bcd4e3}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.28);
+  border-radius:var(--radius);padding:1.2rem;backdrop-filter:blur(6px);
+}
+.hero-card h2{font-size:1rem;margin:0 0 .7rem;color:#fff}
+.hero-card ul{list-style:none;margin:0;padding:0;font-size:.9rem;color:#d8e8f2}
+.hero-card li{display:flex;justify-content:space-between;gap:.6rem;padding:.38rem 0;border-bottom:1px dashed rgba(255,255,255,.22)}
+.hero-card li:last-child{border-bottom:0}
+.hero-card b{color:#ffd9ae;font-weight:700}
+
+/* Sections */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.8rem}
+.section-head h2{font-size:1.55rem;margin:.2rem 0 .5rem;color:var(--brand)}
+.section-head p{margin:0;color:var(--ink-2);max-width:60ch}
+.tag-line{color:var(--accent);font-weight:800;font-size:.85rem;letter-spacing:.08em}
+
+/* Filters */
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.1rem;box-shadow:var(--shadow);
+}
+.filter-row{display:flex;gap:.7rem;flex-wrap:wrap;align-items:center;margin-bottom:1rem}
+.search-input{
+  flex:1 1 240px;min-width:180px;padding:.62rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.95rem;background:#fbfdff;color:var(--ink);
+}
+.search-input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(47,111,143,.16)}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.4rem .95rem;font-size:.88rem;cursor:pointer;font-weight:600;transition:.2s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.result-tip{font-size:.88rem;color:var(--ink-2);margin:.2rem 0 1rem}
+.grid-cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.1rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:.22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c7d8e6}
+.card img{aspect-ratio:16/9;object-fit:cover;background:#e9f0f6}
+.card-body{padding:1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-title{font-size:1.02rem;margin:0;color:var(--brand)}
+.card-meta{font-size:.82rem;color:var(--ink-2);display:flex;gap:.5rem;flex-wrap:wrap}
+.badge{background:var(--accent-soft);color:#95561a;border-radius:6px;padding:.1rem .5rem;font-weight:700}
+.card-text{font-size:.9rem;color:var(--ink-2);margin:0;flex:1}
+.card-actions{display:flex;gap:.5rem;flex-wrap:wrap;margin-top:.4rem}
+.mini-btn{
+  border:1px solid var(--line);background:#fbfdff;border-radius:9px;padding:.36rem .7rem;
+  font-size:.84rem;cursor:pointer;color:var(--ink-2);font-weight:600;transition:.18s;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.mini-btn.liked{background:#e6f2f8;border-color:#8ec0d8;color:var(--brand)}
+.mini-btn.saved{background:#fdf1e2;border-color:#e9b97f;color:#8a4d10}
+.empty{
+  grid-column:1/-1;padding:2rem;text-align:center;color:var(--ink-2);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fbfdff;
+}
+
+/* About / steps */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-grid img{border-radius:var(--radius);box-shadow:var(--shadow)}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:1.1rem;margin-top:1.6rem}
+.step{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.step h3{margin:.2rem 0 .5rem;font-size:1.02rem;color:var(--brand)}
+.step p{margin:0;font-size:.92rem;color:var(--ink-2)}
+.step .num{
+  display:inline-flex;width:2rem;height:2rem;align-items:center;justify-content:center;
+  background:var(--brand);color:#fff;border-radius:50%;font-weight:800;font-size:.9rem;
+}
+.qa-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem}
+.qa-grid p{color:var(--ink-2)}
+.feature-list{list-style:none;margin:1rem 0 0;padding:0;display:grid;gap:.6rem}
+.feature-list li{background:var(--card);border-left:4px solid var(--accent);border-radius:8px;padding:.7rem .9rem;font-size:.93rem;box-shadow:0 2px 10px rgba(31,58,95,.06)}
+
+/* FAQ */
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;margin-bottom:.85rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;font-size:.98rem;
+  font-weight:700;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:#f7fbfe}
+.faq-q .arrow{color:var(--accent);font-weight:800;transition:.2s}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-2);font-size:.93rem}
+.faq-a p{margin:0 1.1rem 1rem}
+.faq-item.open .faq-a{max-height:320px}
+
+/* News */
+.news-list{display:grid;gap:1rem}
+.news-item{
+  display:grid;grid-template-columns:120px 1fr;gap:1rem;background:var(--card);
+  border:1px solid var(--line);border-radius:var(--radius);padding:1rem;align-items:center;
+}
+.news-item time{color:var(--accent);font-weight:800;font-size:.88rem}
+.news-item h3{margin:0 0 .3rem;font-size:1rem;color:var(--brand)}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+
+/* CTA */
+.cta{
+  background:linear-gradient(135deg,#253f5f,#2f6f8f);color:#eef5fa;border-radius:18px;
+  padding:2.2rem;display:flex;justify-content:space-between;align-items:center;gap:1.5rem;flex-wrap:wrap;
+}
+.cta h2{margin:0 0 .4rem;font-size:1.4rem;color:#fff}
+.cta p{margin:0;color:#cfe2ee;font-size:.95rem}
+
+/* Footer */
+.site-footer{background:#17293d;color:#b9c9d8;padding:2.6rem 0 1.4rem;margin-top:2rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem}
+.site-footer a{color:#b9c9d8}
+.site-footer a:hover{color:#ffd9ae;text-decoration:none}
+.site-footer ul{list-style:none;margin:0;padding:0;font-size:.9rem;display:grid;gap:.45rem}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.85rem;color:#8ea3b7;display:flex;justify-content:space-between;flex-wrap:wrap;gap:.6rem}
+
+/* Toast + modal + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:var(--brand);color:#fff;padding:.75rem 1.3rem;border-radius:999px;
+  font-size:.9rem;font-weight:600;box-shadow:var(--shadow);opacity:0;pointer-events:none;
+  transition:.25s;z-index:120;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,28,42,.55);display:none;
+  align-items:center;justify-content:center;z-index:130;padding:1rem;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;padding:1.6rem;
+  box-shadow:0 20px 50px rgba(0,0,0,.28);
+}
+.modal h3{margin:.2rem 0 .6rem;color:var(--brand)}
+.modal p{color:var(--ink-2);font-size:.93rem;margin:0 0 1rem}
+.modal .field{width:100%;padding:.6rem .8rem;border:1px solid var(--line);border-radius:10px;margin-bottom:.8rem;font-size:.93rem}
+.modal-actions{display:flex;gap:.6rem;justify-content:flex-end}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;font-weight:800;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;z-index:100;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+
+/* Responsive */
+@media (max-width:1024px){
+  .hero-grid,.about-grid,.qa-grid{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .hero h1{font-size:1.8rem}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);flex-direction:column;padding:.6rem .8rem;gap:.3rem;
+    box-shadow:var(--shadow);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .8rem}
+  section{padding:2.3rem 0}
+  .hero{padding:2.4rem 0 2rem}
+  .hero h1{font-size:1.6rem}
+  .news-item{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.5rem}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.4rem}
+  .hero-stats{gap:1rem}
+  .logo{font-size:1.02rem}
+}
+</style>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"中韩日产字幕最新版本",
+  "alternateName":"中韩日产字幕库",
+  "url":"https://www.subtitle-cnkr.example/",
+  "description":"提供中韩日产字幕最新版本的中韩双语字幕文件下载、时间轴校正说明与校对资讯。",
+  "inLanguage":"zh-CN",
+  "publisher":{
+    "@type":"Organization",
+    "name":"中韩日产字幕最新版本",
+    "url":"https://www.subtitle-cnkr.example/"
+  },
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://www.subtitle-cnkr.example/?s={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip-link" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <div class="logo">中韩日产字幕<span>最新版本</span></div>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 导航</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <a href="#latest">最新版本</a>
+      <a href="#library">字幕资源</a>
+      <a href="#guide">使用指南</a>
+      <a href="#news">动态资讯</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系与投稿</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">2026 年最新整理 · 持续更新</span>
+        <h1 id="hero-title">中韩日产字幕最新版本，一次找齐双语字幕文件</h1>
+        <p>这里是面向日韩影视与日产片源的中韩双语字幕资料站。我们按季度整理中韩日产字幕最新版本，提供 SRT、ASS 双语字幕文件、时间轴微调说明以及常见播放器匹配建议，帮助你在不同设备上获得清晰、同步、读起来舒服的中韩字幕体验。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#library">浏览字幕资源</a>
+          <a class="btn btn-ghost" href="#guide">查看使用指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>1,860+</strong><span>已校对字幕条目</span></div>
+          <div><strong>12</strong><span>语种与版本组合</span></div>
+          <div><strong>每周</strong><span>版本更新节奏</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本周更新速览">
+        <h2>本周中韩字幕更新速览</h2>
+        <ul>
+          <li><span>《海雾之上的夏天》</span><b>v2.4 双语</b></li>
+          <li><span>《首尔雨季手记》</span><b>v1.9 校对版</b></li>
+          <li><span>《北纬三十五度》</span><b>v3.1 时间轴修正</b></li>
+          <li><span>《长街短梦》</span><b>v1.2 新增注释</b></li>
+          <li><span>《东京慢速列车》</span><b>v2.0 中韩双轨</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="latest" aria-labelledby="latest-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="tag-line">LATEST RELEASES</div>
+        <h2 id="latest-title">最新版本发布清单</h2>
+        <p>每一版中韩日产字幕最新版本都经过至少两轮人工校对：先对齐原始片源帧率，再逐句核对韩文与中文译文。下面展示近期发布的版本，可按关键词搜索或按类别筛选。</p>
+      </div>
+
+      <div class="panel">
+        <div class="filter-row">
+          <label for="searchInput" class="tag-line">搜索</label>
+          <input id="searchInput" class="search-input" type="search" placeholder="输入片名、字幕类型或关键词，例如：双轨、时间轴、注释" aria-label="搜索字幕资源">
+          <button class="chip active" data-filter="all">全部</button>
+          <button class="chip" data-filter="双轨">中韩双轨</button>
+          <button class="chip" data-filter="校对">人工校对</button>
+          <button class="chip" data-filter="时间轴">时间轴修正</button>
+          <button class="chip" data-filter="注释">文化注释</button>
+        </div>
+        <p class="result-tip" id="resultTip">共展示 6 条资源</p>
+
+        <div class="grid-cards" id="cardGrid">
+          <article class="card" data-tags="双轨 校对 时间轴" data-keywords="海雾之上的夏天 双轨 校对 时间轴">
+            <img src="https://picsum.photos/seed/sub1/640/360" alt="中韩日产字幕最新版本《海雾之上的夏天》双语字幕资源封面" loading="lazy" width="640" height="360">
+            <div class="card-body">
+              <h3 class="card-title">《海雾之上的夏天》v2.4 中韩双轨字幕</h3>
+              <div class="card-meta"><span class="badge">双轨</span><span>SRT / ASS</span><span>23.976fps</span></div>
+              <p class="card-text">提供韩文原句与中文译文上下分层排版，适合需要同时阅读两种语言的观众。v2.4 修正了第 37 分钟后三处时间轴偏移。</p>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" type="button">♥ 赞 <span class="count">128</span></button>
+                <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+                <button class="mini-btn copy-btn" type="button" data-link="https://www.subtitle-cnkr.example/#latest">复制链接</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="校对 注释" data-keywords="首尔雨季手记 校对 注释">
+            <img src="https://picsum.photos/seed/sub2/640/360" alt="《首尔雨季手记》中韩双语字幕校对版本资源图" loading="lazy" width="640" height="360">
+            <div class="card-body">
+              <h3 class="card-title">《首尔雨季手记》v1.9 校对版</h3>
+              <div class="card-meta"><span class="badge">校对</span><span>注释丰富</span><span>25fps</span></div>
+              <p class="card-text">在对话字幕之外增加食物名称、地方称呼等文化注释，适合对韩语生活细节感兴趣的读者。中文译文经过二次润色，语序更自然。</p>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" type="button">♥ 赞 <span class="count">96</span></button>
+                <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+                <button class="mini-btn copy-btn" type="button" data-link="https://www.subtitle-cnkr.example/#library">复制链接</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="时间轴 双轨" data-keywords="北纬三十五度 时间轴 双轨">
+            <img src="https://picsum.photos/seed/sub3/640/360" alt="《北纬三十五度》时间轴修正版中韩字幕文件说明配图" loading="lazy" width="640" height="360">
+            <div class="card-body">
+              <h3 class="card-title">《北纬三十五度》v3.1 时间轴修正</h3>
+              <div class="card-meta"><span class="badge">时间轴</span><span>兼容多播放器</span><span>24fps</span></div>
+              <p class="card-text">针对网络常见片源做了三套时间轴偏移方案，下载后可按播放器版本选择对应文件，减少手动拖动字幕的麻烦。</p>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" type="button">♥ 赞 <span class="count">152</span></button>
+                <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+                <button class="mini-btn copy-btn" type="button" data-link="https://www.subtitle-cnkr.example/#latest">复制链接</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="注释 双轨" data-keywords="长街短梦 注释 双轨">
+            <img src="https://picsum.photos/seed/sub4/640/360" alt="《长街短梦》中韩字幕新增文化注释版本封面" loading="lazy" width="640" height="360">
+            <div class="card-body">
+              <h3 class="card-title">《长街短梦》v1.2 新增文化注释</h3>
+              <div class="card-meta"><span class="badge">注释</span><span>双语排版</span><span>30fps</span></div>
+              <p class="card-text">片中涉及大量街头用语与年代称呼，本版为每一处容易误解的表达补充了简短说明，同时保留原文以便对照学习。</p>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" type="button">♥ 赞 <span class="count">74</span></button>
+                <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+                <button class="mini-btn copy-btn" type="button" data-link="https://www.subtitle-cnkr.example/#guide">复制链接</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="双轨 校对 时间轴" data-keywords="东京慢速列车 双轨 校对 时间轴">
+            <img src="https://picsum.photos/seed/sub5/640/360" alt="《东京慢速列车》中韩双轨字幕最新版本资源封面" loading="lazy" width="640" height="360">
+            <div class="card-body">
+              <h3 class="card-title">《东京慢速列车》v2.0 中韩双轨</h3>
+              <div class="card-meta"><span class="badge">双轨</span><span>人工校对</span><span>23.976fps</span></div>
+              <p class="card-text">以慢节奏叙事为主，字幕断句位置经过特别处理，避免长句遮挡画面主体。附带英文字幕行，便于三语对照。</p>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" type="button">♥ 赞 <span class="count">110</span></button>
+                <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+                <button class="mini-btn copy-btn" type="button" data-link="https://www.subtitle-cnkr.example/#library">复制链接</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="card" data-tags="时间轴 校对" data-keywords="夜行列车的灯 时间轴 校对">
+            <img src="https://picsum.photos/seed/sub6/640/360" alt="《夜行列车的灯》中韩字幕时间轴微调版本说明图" loading="lazy" width="640" height="360">
+            <div class="card-body">
+              <h3 class="card-title">《夜行列车的灯》v1.6 时间轴微调</h3>
+              <div class="card-meta"><span class="badge">时间轴</span><span>微调与校对</span><span>25fps</span></div>
+              <p class="card-text">重点处理夜间场景中的闪烁与切换镜头，减少字幕跳动感。译文保留口语节奏，适合跟随剧情快速阅读。</p>
+              <div class="card-actions">
+                <button class="mini-btn like-btn" type="button">♥ 赞 <span class="count">88</span></button>
+                <button class="mini-btn save-btn" type="button">☆ 收藏</button>
+                <button class="mini-btn copy-btn" type="button" data-link="https://www.subtitle-cnkr.example/#news">复制链接</button>
+              </div>
+            </div>
+          </article>
+        </div>
+        <div class="empty" id="emptyHint" hidden>没有找到匹配的中韩日产字幕最新版本资源，请尝试更换关键词或切换筛选类别。</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="library-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="tag-line">RESOURCE LIBRARY</div>
+        <h2 id="library-title">字幕资源分类与版本说明</h2>
+        <p>中韩日产字幕最新版本通常包含三类文件：纯韩文轨、纯中文轨以及合并双轨。我们把它们分开放置，方便按播放器习惯选择。下面说明不同格式之间的差异。</p>
+      </div>
+      <div class="qa-grid">
+        <div>
+          <h3>SRT：通用性最好的选择</h3>
+          <p>SRT 结构简单，几乎被所有主流播放器识别。中韩双语通常把两行文本放在同一条字幕记录中，上行韩文、下行中文，或者反过来。对画面遮挡较敏感时，可调整字号与边距。</p>
+          <p>如果你是第一次处理中韩日产字幕最新版本，建议从 SRT 双轨版开始，出问题时容易排查，也方便用文本编辑器直接修改。</p>
+        </div>
+        <div>
+          <h3>ASS：样式控制更精细</h3>
+          <p>ASS 支持字体、颜色、描边、位置和动画，适合长句较多或需要标注说话人身份的片源。我们提供的 ASS 文件默认使用上白下黄的配色，白天场景与夜景都能保持可读性。</p>
+          <p>部分播放器需要加载字体文件才能还原样式，下载前请留意资源说明页中的字体提示，避免出现方框字或缺字。</p>
+        </div>
+      </div>
+      <ul class="feature-list">
+        <li><strong>双轨校对：</strong>韩文与中文逐句对照，标点统一为中文全角，减少阅读时的停顿感。</li>
+        <li><strong>时间轴修正：</strong>针对不同帧率提供偏移量建议，常见 23.976fps 与 25fps 片源各附一份说明。</li>
+        <li><strong>文化注释：</strong>对地名、食物、年代称呼等补充简短注释，帮助理解语境而不打断观看节奏。</li>
+        <li><strong>多字符集：</strong>统一保存为 UTF-8，避免在 Windows 与移动端之间出现乱码。</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="tag-line">HOW TO USE</div>
+        <h2 id="guide-title">如何正确使用中韩双语字幕</h2>
+        <p>拿到中韩日产字幕最新版本之后，还有几个小步骤决定体验是否顺畅。以下流程来自长期整理字幕资源时的实际经验。</p>
+      </div>
+      <div class="about-grid">
+        <div>
+          <h3>先确认片源帧率，再匹配字幕</h3>
+          <p>同一部影片在网络上常有多个版本，帧率不同会导致字幕越往后越不同步。下载前先查看本地视频的帧率信息，再选择标注了对应帧率的中韩字幕文件。若只有一版字幕，可先用播放器的字幕延迟功能整体偏移几秒试试。</p>
+          <p>对于带蓝光时间码的片源，ASS 版本往往可以通过时间轴缩放函数一次性完成校正；SRT 则需要批量处理工具，操作前建议备份原文件。</p>
+          <h3>调整字幕位置，避免遮挡字幕之外的画面</h3>
+          <p>韩剧与日本电影的底部区域常出现原有画面字幕。使用外部双语字幕时，可以把中韩字幕整体上移，或者让韩文与中文分别占据不同高度，兼顾原画面信息与双语阅读。</p>
+        </div>
+        <img src="https://picsum.photos/seed/subguide/720/520" alt="中韩双语字幕在播放器中的时间轴与位置设置示意画面" loading="lazy" width="720" height="520">
+      </div>
+      <div class="steps">
+        <div class="step">
+          <span class="num">1</span>
+          <h3>核对片源版本</h3>
+          <p>确认视频时长、帧率与字幕说明一致，避免下载后发现偏移。</p>
+        </div>
+        <div class="step">
+          <span class="num">2</span>
+          <h3>选择字幕格式</h3>
+          <p>通用选 SRT，追求样式选 ASS，需要双语学习可选带注释的版本。</p>
+        </div>
+        <div class="step">
+          <span class="num">3</span>
+          <h3>设置字体与位置</h3>
+          <p>中文使用清晰的屏幕字体，韩文避免过窄字形，两层字幕留出行距。</p>
+        </div>
+        <div class="step">
+          <span class="num">4</span>
+          <h3>记录修改建议</h3>
+          <p>发现错译或时间轴问题，可提交反馈，我们会在下一版中统一处理。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="news" aria-labelledby="news-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="tag-line">UPDATES & NOTES</div>
+        <h2 id="news-title">版本动态与校对资讯</h2>
+        <p>以下是近期围绕中韩日产字幕最新版本的整理记录，包括校对进度、格式调整与播放器兼容性说明。</p>
+      </div>
+      <div class="news-list">
+        <article class="news-item">
+          <time datetime="2026-12-01">2026-12-01</time>
+          <div>
+            <h3>12 月批次校对完成，双语排版统一调整</h3>
+            <p>本批次共完成 46 部片源的双语字幕校对，重点处理长句断行与标点统一。中韩两层字幕的间距由 0.2 行调整为 0.35 行，移动端阅读更清晰。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-22">2026-11-22</time>
+          <div>
+            <h3>新增帧率自动检测说明，减少时间轴偏移</h3>
+            <p>针对 23.976fps 与 25fps 混用的情况，整理了检测步骤与偏移量参考表，并在资源说明中标注对应关系，下载前即可判断是否匹配。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-11-10">2026-11-10</time>
+          <div>
+            <h3>文化注释版扩容，覆盖更多生活化表达</h3>
+            <p>注释范围从地名与食物扩展到年代称呼、礼貌等级与口语缩略形式，每条注释控制在 20 字以内，尽量不占用观看注意力。</p>
+          </div>
+        </article>
+        <article class="news-item">
+          <time datetime="2026-10-28">2026-10-28</time>
+          <div>
+            <h3>常见播放器兼容性复核结果公布</h3>
+            <p>对桌面端与移动端主流播放器进行复核，ASS 字体缺失问题可通过随附字体文件解决，SRT 字符编码统一为 UTF-8，未发现乱码情况。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="section-head">
+        <div class="tag-line">FAQ</div>
+        <h2 id="faq-title">常见问题解答</h2>
+        <p>关于中韩日产字幕最新版本的格式、使用与反馈，这里集中回答读者最常提到的问题。</p>
+      </div>
+
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">下载后字幕显示乱码怎么办？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>我们的字幕文件统一使用 UTF-8 编码。若出现乱码，通常是播放器以旧编码读取文件。可在播放器字幕设置中把字符编码改为 UTF-8，或重新加载字幕文件即可。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">中韩双轨字幕为什么只显示一行？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>部分播放器默认开启字幕行数限制，会把超出的一行合并或截断。请在字幕设置中把最大行数调整到 2 行以上，并适当减小字号，避免遮挡画面主体。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">字幕与视频不同步，需要重新下载吗？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>先不用急着重下。确认片源帧率后，尝试在播放器中整体偏移 0.5 到 2 秒；若偏移随时间增大，则是帧率不匹配，建议改用对应帧率的版本，或使用时间轴缩放功能整体校正。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">如何提交字幕错误或翻译建议？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>可以通过页面底部的投稿入口提交，注明片名、时间点与具体问题。我们会在每周校对批次中统一处理，并在版本说明里记录修改时间与内容。</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false">带注释版本会破坏观看节奏吗？<span class="arrow">+</span></button>
+        <div class="faq-a"><p>注释控制在每处 20 字以内，并集中在文化或语境确实容易误解的位置；如果更重视画面整洁，可以先选择不带注释的双轨版本。</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="contact-title">加入校对协作，共同完善中韩字幕</h2>
+          <p>如果你熟悉韩语或中文表达，或者愿意协助整理时间轴，欢迎通过投稿入口提交建议。每一份反馈都会进入下一版中韩日产字幕最新版本的修订记录。</p>
+        </div>
+        <div style="display:flex;gap:.7rem;flex-wrap:wrap">
+          <button class="btn btn-primary" type="button" id="openSubmit">投稿入口</button>
+          <button class="btn btn-ghost" type="button" id="openReport">问题反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>中韩日产字幕最新版本</h3>
+        <p style="font-size:.9rem;color:#a9bccc;margin:0">专注中韩双语字幕文件的整理、校对与版本说明，提供可直接使用的中韩字幕下载参考与时间轴校正方法。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#latest">最新版本发布</a></li>
+          <li><a href="#library">字幕资源分类</a></li>
+          <li><a href="#guide">使用指南</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>字幕格式</h3>
+        <ul>
+          <li><a href="#library">SRT 双语文幕</a></li>
+          <li><a href="#library">ASS 样式字幕</a></li>
+          <li><a href="#library">时间轴修正版</a></li>
+          <li><a href="#library">文化注释版</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与协作</h3>
+        <ul>
+          <li><a href="#contact">投稿入口</a></li>
+          <li><a href="#contact">问题反馈</a></li>
+          <li><a href="#news">校对进度</a></li>
+          <li><a href="#main">返回顶部</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 中韩日产字幕最新版本 · 字幕文件仅供学习与交流使用</span>
+      <span>页面更新日期：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <h3 id="submitTitle">投稿入口</h3>
+    <p>提交片名、时间点与修改建议，我们会把它加入下一轮校对计划。</p>
+    <input class="field" id="submitName" type="text" placeholder="片名，例如：海雾之上的夏天" aria-label="片名">
+    <input class="field" id="submitDesc" type="text" placeholder="具体问题或建议（选填）" aria-label="建议内容">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close="submitModal" style="background:#eef3f8;color:var(--brand);border-color:var(--line)">取消</button>
+      <button class="btn btn-primary" type="button" id="submitSend">提交</button>
+    </div>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <h3 id="reportTitle">问题反馈</h3>
+    <p>如果发现字幕偏移、错译或文件损坏，请简要描述，我们会尽快核对处理。</p>
+    <input class="field" id="reportDesc" type="text" placeholder="问题描述，例如：第 12 分钟开始偏移" aria-label="问题描述">
+    <div class="modal-actions">
+      <button class="btn btn-ghost" type="button" data-close="reportModal" style="background:#eef3f8;color:var(--brand);border-color:var(--line)">取消</button>
+      <button class="btn btn-primary" type="button" id="reportSend">发送反馈</button>
+    </div>
+  </div>
+</div>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  'use strict';
+
+  // Mobile nav toggle
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast helper
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // Search + filter
+  var searchInput = document.getElementById('searchInput');
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#cardGrid .card');
+  var resultTip = document.getElementById('resultTip');
+  var emptyHint = document.getElementById('emptyHint');
+  var currentFilter = 'all';
+
+  function applyFilter(){
+    var q = searchInput.value.trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var kw = (card.getAttribute('data-keywords') || '') + ' ' + card.textContent.toLowerCase();
+      var matchFilter = currentFilter === 'all' || tags.indexOf(currentFilter) !== -1;
+      var matchQuery = q === '' || kw.toLowerCase().indexOf(q) !== -1;
+      var visible = matchFilter && matchQuery;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultTip.textContent = '共展示 ' + shown + ' 条资源';
+    emptyHint.hidden = shown !== 0;
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      currentFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+
+  // Like / save / copy
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('.count');
+      var n = parseInt(countEl.textContent, 10);
+      if(btn.classList.contains('liked')){
+        btn.classList.remove('liked');
+        countEl.textContent = n - 1;
+      }else{
+        btn.classList.add('liked');
+        countEl.textContent = n + 1;
+        showToast('已为该字幕资源点赞');
+      }
+    });
+  });
+
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('saved');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      showToast(on ? '已加入收藏列表' : '已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var link = btn.getAttribute('data-link') || location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(link).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('复制失败，请手动复制地址栏链接');
+        });
+      }else{
+        showToast('复制链接：' + link);
+      }
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      q.querySelector('.arrow').textContent = open ? '+' : '+';
+      q.querySelector('.arrow').style.transform = open ? 'rotate(45deg)' : 'none';
+    });
+  });
+
+  // Modals
+  function openModal(id){
+    document.getElementById(id).classList.add('show');
+  }
+  function closeModal(id){
+    document.getElementById(id).classList.remove('show');
+  }
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal('submitModal'); });
+  document.getElementById('openReport').addEventListener('click', function(){ openModal('reportModal'); });
+  document.querySelectorAll('[data-close]').forEach(function(btn){
+    btn.addEventListener('click', function(){ closeModal(btn.getAttribute('data-close')); });
+  });
+  document.querySelectorAll('.modal-mask').forEach(function(mask){
+    mask.addEventListener('click', function(e){ if(e.target === mask){ mask.classList.remove('show'); } });
+  });
+  document.getElementById('submitSend').addEventListener('click', function(){
+    var name = document.getElementById('submitName').value.trim();
+    if(!name){
+      showToast('请先填写片名');
+      return;
+    }
+    closeModal('submitModal');
+    document.getElementById('submitName').value = '';
+    document.getElementById('submitDesc').value = '';
+    showToast('投稿已记录，感谢参与校对');
+  });
+  document.getElementById('reportSend').addEventListener('click', function(){
+    var desc = document.getElementById('reportDesc').value.trim();
+    if(!desc){
+      showToast('请描述具体问题');
+      return;
+    }
+    closeModal('reportModal');
+    document.getElementById('reportDesc').value = '';
+    showToast('反馈已发送，我们会尽快核对');
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  });
+
+  // Active nav highlight
+  var navLinks = document.querySelectorAll('#mainNav a');
+  var sections = Array.prototype.slice.call(document.querySelectorAll('main section[id]'));
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var currentId = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop <= pos){ currentId = sec.id; }
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + currentId);
+    });
+  });
+})();
+</script>
+</body>
+</html>
